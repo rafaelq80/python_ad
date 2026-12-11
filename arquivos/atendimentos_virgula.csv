@@ -1,0 +1,101 @@
+﻿id_atendimento,data_atendimento,tipo_atendimento,id_paciente,nome,idade,cidade,estado,convenio,custo_atendimento,nota_satisfacao
+1,2026-05-21,Urgência,1001,Heitor Dias,18,São Paulo,SP,Plano de Saúde,717.74,5
+2,2026-01-17,Consulta,1002,Ana Barbosa,28,Porto Alegre,RS,Particular,529.02,1
+3,2026-04-23,Urgência,1003,Patrícia Oliveira,36,Porto Alegre,RS,Particular,2752.3,2
+4,2026-05-23,Urgência,1004,Elisa Dias,44,Curitiba,PR,Particular,687.51,1
+5,2026-11-06,Consulta,1005,Isabela Santos,6,Curitiba,PR,Plano de Saúde,494.57,1
+6,2026-02-10,Internação,1006,Thiago Ferreira,81,Porto Alegre,RS,Plano de Saúde,22479.94,3
+7,2026-01-24,Urgência,1007,Heitor Santos,38,Campinas,SP,Particular,3051.48,1
+8,2026-11-22,Consulta,1008,Marcos Cardoso,48,Recife,PE,SUS,307.13,3
+9,2026-11-08,Urgência,1009,Felipe Nogueira,32,Campinas,SP,Particular,1833.01,3
+10,2026-06-16,Internação,1010,Bruno Dias,5,Niterói,RJ,SUS,11825.63,1
+11,2026-04-19,Consulta,1011,Rafael Lima,83,Curitiba,PR,SUS,257.15,2
+12,2026-10-27,Consulta,1012,Otávio Oliveira,52,Belo Horizonte,MG,SUS,314.49,2
+13,2026-01-25,Consulta,1013,Diego Cardoso,81,Campinas,SP,Particular,744.06,4
+14,2026-07-15,Urgência,1014,Yuri Martins,68,Porto Alegre,RS,SUS,3410.34,1
+15,2026-10-02,Urgência,1015,Isabela Santos,83,Campinas,SP,SUS,745.81,4
+16,2026-05-15,Consulta,1016,Sofia Santos,23,São Paulo,SP,Plano de Saúde,834.47,3
+17,2026-03-20,Urgência,1017,Marcos Santos,21,Niterói,RJ,Plano de Saúde,3355.85,5
+18,2026-09-08,Internação,1018,Ana Barbosa,47,Curitiba,PR,SUS,8267.95,2
+19,2026-02-13,Internação,1019,Rafael Souza,9,Campinas,SP,Plano de Saúde,19848.36,2
+20,2026-05-16,Urgência,1020,Sofia Souza,78,Rio de Janeiro,RJ,SUS,3389.53,5
+21,2026-06-09,Urgência,1021,Natália Pereira,84,Niterói,RJ,SUS,1758.11,5
+22,2026-04-26,Consulta,1022,Carla Gomes,3,Niterói,RJ,Plano de Saúde,565.44,5
+23,2026-11-20,Consulta,1023,Bruno Dias,9,Campinas,SP,Particular,794.73,1
+24,2026-09-06,Consulta,1024,Gabriela Nogueira,17,Belo Horizonte,MG,Plano de Saúde,851.64,5
+25,2026-08-31,Urgência,1025,Otávio Dias,13,Niterói,RJ,Particular,2442.85,3
+26,2026-01-28,Consulta,1026,Diego Almeida,52,Recife,PE,Plano de Saúde,404.48,1
+27,2026-10-02,Consulta,1027,Patrícia Cardoso,55,Niterói,RJ,Particular,358.91,2
+28,2026-08-15,Internação,1028,Thiago Barbosa,7,Campinas,SP,Plano de Saúde,24984.21,1
+29,2026-03-27,Internação,1029,Otávio Martins,62,Niterói,RJ,Particular,22022.31,1
+30,2026-07-19,Consulta,1030,Isabela Santos,59,São Paulo,SP,SUS,467.26,5
+31,2026-03-21,Urgência,1031,Gabriela Ferreira,28,Recife,PE,Particular,2195.46,5
+32,2026-01-30,Consulta,1032,Bruno Oliveira,62,Curitiba,PR,Plano de Saúde,839.54,5
+33,2026-04-06,Consulta,1033,Carla Oliveira,9,Campinas,SP,Plano de Saúde,796.36,4
+34,2026-10-24,Consulta,1034,Yuri Almeida,80,Niterói,RJ,Particular,464.42,5
+35,2026-05-14,Urgência,1035,Gabriela Pereira,41,Curitiba,PR,Particular,1223.4,2
+36,2026-08-23,Urgência,1036,Larissa Santos,10,Belo Horizonte,MG,Particular,1820.69,5
+37,2026-10-03,Internação,1037,Gabriela Nogueira,34,Campinas,SP,Particular,23531.71,1
+38,2026-05-26,Internação,1038,Felipe Martins,70,Curitiba,PR,Plano de Saúde,9655.38,5
+39,2026-02-23,Consulta,1039,Elisa Ferreira,15,Belo Horizonte,MG,Particular,706.81,2
+40,2026-06-25,Consulta,1040,Gabriela Pereira,82,Niterói,RJ,SUS,529.06,3
+41,2026-02-17,Internação,1041,Otávio Souza,36,São Paulo,SP,Particular,3078.01,2
+42,2026-03-24,Urgência,1042,Patrícia Nogueira,55,Belo Horizonte,MG,Plano de Saúde,429.98,1
+43,2026-10-07,Internação,1043,Bruno Souza,48,Rio de Janeiro,RJ,Plano de Saúde,15155.55,4
+44,2026-07-06,Consulta,1044,Bruno Gomes,27,Belo Horizonte,MG,Plano de Saúde,337.15,1
+45,2026-11-14,Consulta,1045,Elisa Dias,21,Porto Alegre,RS,Particular,811.06,1
+46,2026-07-30,Consulta,1046,Heitor Ferreira,21,Curitiba,PR,Plano de Saúde,231.07,1
+47,2026-04-13,Internação,1047,Patrícia Gomes,40,Niterói,RJ,Particular,7904.32,2
+48,2026-02-05,Consulta,1048,Isabela Gomes,83,Belo Horizonte,MG,Plano de Saúde,449.76,5
+49,2026-03-01,Consulta,1049,Isabela Cardoso,75,São Paulo,SP,SUS,178.69,5
+50,2026-08-12,Consulta,1050,Yuri Nogueira,15,Curitiba,PR,SUS,824.63,2
+51,2026-01-01,Consulta,1051,Sofia Santos,69,Porto Alegre,RS,Plano de Saúde,689.57,2
+52,2026-06-19,Consulta,1052,Yuri Gomes,85,Campinas,SP,Particular,689.82,3
+53,2026-06-17,Consulta,1053,Natália Ribeiro,38,Porto Alegre,RS,Plano de Saúde,245.47,4
+54,2026-03-31,Urgência,1054,Yuri Oliveira,39,Porto Alegre,RS,SUS,2098.61,1
+55,2026-08-09,Consulta,1055,Vanessa Oliveira,84,Niterói,RJ,SUS,498.74,4
+56,2026-03-28,Urgência,1056,Carla Ferreira,66,Recife,PE,Plano de Saúde,2362.12,3
+57,2026-06-08,Consulta,1057,Heitor Santos,26,Niterói,RJ,Particular,168.32,2
+58,2026-08-22,Internação,1058,Otávio Pereira,74,Campinas,SP,Particular,18803.61,4
+59,2026-03-17,Consulta,1059,Ana Santos,14,Niterói,RJ,SUS,314.13,5
+60,2026-03-04,Consulta,1060,Patrícia Cardoso,60,Niterói,RJ,Plano de Saúde,548.35,5
+61,2026-11-10,Urgência,1061,Sofia Lima,71,Recife,PE,SUS,3181.35,4
+62,2026-11-23,Consulta,1062,Isabela Santos,67,Niterói,RJ,SUS,620.06,3
+63,2026-05-01,Consulta,1063,Isabela Gomes,41,Belo Horizonte,MG,Plano de Saúde,210.43,2
+64,2026-04-20,Consulta,1064,Carla Lima,53,Rio de Janeiro,RJ,SUS,556.96,4
+65,2026-07-19,Consulta,1065,Vanessa Ribeiro,3,Porto Alegre,RS,Plano de Saúde,435.29,1
+66,2026-07-19,Internação,1066,Otávio Nogueira,70,Belo Horizonte,MG,Plano de Saúde,22751.85,4
+67,2026-09-06,Consulta,1067,Ana Lima,44,Porto Alegre,RS,Plano de Saúde,659.36,4
+68,2026-03-07,Urgência,1068,Yuri Nogueira,4,Recife,PE,SUS,2234.87,1
+69,2026-03-11,Consulta,1069,Patrícia Cardoso,7,Porto Alegre,RS,SUS,434.33,2
+70,2026-07-14,Consulta,1070,Isabela Santos,54,Curitiba,PR,SUS,776.18,4
+71,2026-06-29,Consulta,1071,Heitor Pereira,9,São Paulo,SP,Plano de Saúde,180.19,1
+72,2026-01-11,Internação,1072,Yuri Cardoso,31,Niterói,RJ,Particular,13418.34,1
+73,2026-08-27,Urgência,1073,Isabela Santos,48,Niterói,RJ,Particular,2278.27,1
+74,2026-06-09,Urgência,1074,Diego Oliveira,4,Rio de Janeiro,RJ,SUS,2184.97,4
+75,2026-02-08,Consulta,1075,Vanessa Ribeiro,81,Niterói,RJ,Particular,226.43,3
+76,2026-10-17,Internação,1076,Bruno Gomes,69,Campinas,SP,SUS,17553.47,1
+77,2026-01-07,Consulta,1077,Otávio Souza,63,Curitiba,PR,Particular,475.14,3
+78,2026-03-20,Urgência,1078,Otávio Cardoso,67,Recife,PE,Plano de Saúde,1237.26,5
+79,2026-08-12,Urgência,1079,Vanessa Ferreira,42,Recife,PE,Particular,2975.27,1
+80,2026-05-05,Consulta,1080,Patrícia Oliveira,79,Recife,PE,Plano de Saúde,434.24,1
+81,2026-04-04,Consulta,1081,Rafael Dias,46,Curitiba,PR,SUS,405.25,5
+82,2026-10-12,Urgência,1082,Ana Nogueira,25,Belo Horizonte,MG,Particular,1148.2,4
+83,2026-09-01,Consulta,1083,Rafael Martins,3,Niterói,RJ,Particular,370.68,4
+84,2026-10-25,Urgência,1084,Marcos Martins,71,Belo Horizonte,MG,Plano de Saúde,1465.65,5
+85,2026-05-19,Consulta,1085,João Ferreira,30,Recife,PE,Particular,690.96,3
+86,2026-04-09,Consulta,1086,Gabriela Ribeiro,62,Rio de Janeiro,RJ,SUS,693.44,5
+87,2026-04-10,Urgência,1087,João Dias,47,Campinas,SP,Particular,1337.03,5
+88,2026-01-28,Consulta,1088,Thiago Ferreira,90,São Paulo,SP,Particular,628.4,4
+89,2026-10-21,Consulta,1089,João Martins,62,São Paulo,SP,SUS,405.53,1
+90,2026-02-28,Consulta,1090,Carla Lima,63,Recife,PE,Particular,582.77,1
+91,2026-02-13,Consulta,1091,Heitor Barbosa,72,Belo Horizonte,MG,SUS,604.74,5
+92,2026-08-19,Consulta,1092,Patrícia Ferreira,76,Porto Alegre,RS,SUS,379.04,5
+93,2026-04-17,Consulta,1093,Gabriela Ferreira,85,Campinas,SP,Particular,267.79,2
+94,2026-01-02,Urgência,1094,Otávio Martins,89,Rio de Janeiro,RJ,Plano de Saúde,1856.73,1
+95,2026-08-21,Consulta,1095,Carla Pereira,30,Belo Horizonte,MG,SUS,740.87,5
+96,2026-08-06,Urgência,1096,Diego Nogueira,29,Niterói,RJ,Plano de Saúde,861.87,3
+97,2026-01-31,Urgência,1097,Felipe Santos,40,Campinas,SP,Plano de Saúde,2721.77,5
+98,2026-03-05,Internação,1098,Patrícia Ribeiro,39,Recife,PE,Plano de Saúde,11855.19,3
+99,2026-08-13,Consulta,1099,Carla Oliveira,6,Recife,PE,SUS,700.9,5
+100,2026-04-28,Consulta,1100,Vanessa Oliveira,3,Campinas,SP,Plano de Saúde,766.07,5

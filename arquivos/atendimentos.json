@@ -1,0 +1,1911 @@
+{
+  "hospital": {
+    "nome": "Hospital Exemplo",
+    "unidade": {
+      "cidade": "São Paulo",
+      "estado": "SP"
+    }
+  },
+  "atendimentos": [
+    {
+      "id_atendimento": 1,
+      "data_atendimento": "2026-05-21",
+      "tipo_atendimento": "Urgência",
+      "paciente": {
+        "id_paciente": 1001,
+        "nome": "Heitor Dias",
+        "idade": 18,
+        "endereco": {
+          "cidade": "São Paulo",
+          "estado": "SP"
+        }
+      },
+      "financeiro": {
+        "convenio": "Plano de Saúde",
+        "custo_atendimento": 717.74
+      },
+      "nota_satisfacao": 5
+    },
+    {
+      "id_atendimento": 2,
+      "data_atendimento": "2026-01-17",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1002,
+        "nome": "Ana Barbosa",
+        "idade": 28,
+        "endereco": {
+          "cidade": "Porto Alegre",
+          "estado": "RS"
+        }
+      },
+      "financeiro": {
+        "convenio": "Particular",
+        "custo_atendimento": 529.02
+      },
+      "nota_satisfacao": 1
+    },
+    {
+      "id_atendimento": 3,
+      "data_atendimento": "2026-04-23",
+      "tipo_atendimento": "Urgência",
+      "paciente": {
+        "id_paciente": 1003,
+        "nome": "Patrícia Oliveira",
+        "idade": 36,
+        "endereco": {
+          "cidade": "Porto Alegre",
+          "estado": "RS"
+        }
+      },
+      "financeiro": {
+        "convenio": "Particular",
+        "custo_atendimento": 2752.3
+      },
+      "nota_satisfacao": 2
+    },
+    {
+      "id_atendimento": 4,
+      "data_atendimento": "2026-05-23",
+      "tipo_atendimento": "Urgência",
+      "paciente": {
+        "id_paciente": 1004,
+        "nome": "Elisa Dias",
+        "idade": 44,
+        "endereco": {
+          "cidade": "Curitiba",
+          "estado": "PR"
+        }
+      },
+      "financeiro": {
+        "convenio": "Particular",
+        "custo_atendimento": 687.51
+      },
+      "nota_satisfacao": 1
+    },
+    {
+      "id_atendimento": 5,
+      "data_atendimento": "2026-11-06",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1005,
+        "nome": "Isabela Santos",
+        "idade": 6,
+        "endereco": {
+          "cidade": "Curitiba",
+          "estado": "PR"
+        }
+      },
+      "financeiro": {
+        "convenio": "Plano de Saúde",
+        "custo_atendimento": 494.57
+      },
+      "nota_satisfacao": 1
+    },
+    {
+      "id_atendimento": 6,
+      "data_atendimento": "2026-02-10",
+      "tipo_atendimento": "Internação",
+      "paciente": {
+        "id_paciente": 1006,
+        "nome": "Thiago Ferreira",
+        "idade": 81,
+        "endereco": {
+          "cidade": "Porto Alegre",
+          "estado": "RS"
+        }
+      },
+      "financeiro": {
+        "convenio": "Plano de Saúde",
+        "custo_atendimento": 22479.94
+      },
+      "nota_satisfacao": 3
+    },
+    {
+      "id_atendimento": 7,
+      "data_atendimento": "2026-01-24",
+      "tipo_atendimento": "Urgência",
+      "paciente": {
+        "id_paciente": 1007,
+        "nome": "Heitor Santos",
+        "idade": 38,
+        "endereco": {
+          "cidade": "Campinas",
+          "estado": "SP"
+        }
+      },
+      "financeiro": {
+        "convenio": "Particular",
+        "custo_atendimento": 3051.48
+      },
+      "nota_satisfacao": 1
+    },
+    {
+      "id_atendimento": 8,
+      "data_atendimento": "2026-11-22",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1008,
+        "nome": "Marcos Cardoso",
+        "idade": 48,
+        "endereco": {
+          "cidade": "Recife",
+          "estado": "PE"
+        }
+      },
+      "financeiro": {
+        "convenio": "SUS",
+        "custo_atendimento": 307.13
+      },
+      "nota_satisfacao": 3
+    },
+    {
+      "id_atendimento": 9,
+      "data_atendimento": "2026-11-08",
+      "tipo_atendimento": "Urgência",
+      "paciente": {
+        "id_paciente": 1009,
+        "nome": "Felipe Nogueira",
+        "idade": 32,
+        "endereco": {
+          "cidade": "Campinas",
+          "estado": "SP"
+        }
+      },
+      "financeiro": {
+        "convenio": "Particular",
+        "custo_atendimento": 1833.01
+      },
+      "nota_satisfacao": 3
+    },
+    {
+      "id_atendimento": 10,
+      "data_atendimento": "2026-06-16",
+      "tipo_atendimento": "Internação",
+      "paciente": {
+        "id_paciente": 1010,
+        "nome": "Bruno Dias",
+        "idade": 5,
+        "endereco": {
+          "cidade": "Niterói",
+          "estado": "RJ"
+        }
+      },
+      "financeiro": {
+        "convenio": "SUS",
+        "custo_atendimento": 11825.63
+      },
+      "nota_satisfacao": 1
+    },
+    {
+      "id_atendimento": 11,
+      "data_atendimento": "2026-04-19",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1011,
+        "nome": "Rafael Lima",
+        "idade": 83,
+        "endereco": {
+          "cidade": "Curitiba",
+          "estado": "PR"
+        }
+      },
+      "financeiro": {
+        "convenio": "SUS",
+        "custo_atendimento": 257.15
+      },
+      "nota_satisfacao": 2
+    },
+    {
+      "id_atendimento": 12,
+      "data_atendimento": "2026-10-27",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1012,
+        "nome": "Otávio Oliveira",
+        "idade": 52,
+        "endereco": {
+          "cidade": "Belo Horizonte",
+          "estado": "MG"
+        }
+      },
+      "financeiro": {
+        "convenio": "SUS",
+        "custo_atendimento": 314.49
+      },
+      "nota_satisfacao": 2
+    },
+    {
+      "id_atendimento": 13,
+      "data_atendimento": "2026-01-25",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1013,
+        "nome": "Diego Cardoso",
+        "idade": 81,
+        "endereco": {
+          "cidade": "Campinas",
+          "estado": "SP"
+        }
+      },
+      "financeiro": {
+        "convenio": "Particular",
+        "custo_atendimento": 744.06
+      },
+      "nota_satisfacao": 4
+    },
+    {
+      "id_atendimento": 14,
+      "data_atendimento": "2026-07-15",
+      "tipo_atendimento": "Urgência",
+      "paciente": {
+        "id_paciente": 1014,
+        "nome": "Yuri Martins",
+        "idade": 68,
+        "endereco": {
+          "cidade": "Porto Alegre",
+          "estado": "RS"
+        }
+      },
+      "financeiro": {
+        "convenio": "SUS",
+        "custo_atendimento": 3410.34
+      },
+      "nota_satisfacao": 1
+    },
+    {
+      "id_atendimento": 15,
+      "data_atendimento": "2026-10-02",
+      "tipo_atendimento": "Urgência",
+      "paciente": {
+        "id_paciente": 1015,
+        "nome": "Isabela Santos",
+        "idade": 83,
+        "endereco": {
+          "cidade": "Campinas",
+          "estado": "SP"
+        }
+      },
+      "financeiro": {
+        "convenio": "SUS",
+        "custo_atendimento": 745.81
+      },
+      "nota_satisfacao": 4
+    },
+    {
+      "id_atendimento": 16,
+      "data_atendimento": "2026-05-15",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1016,
+        "nome": "Sofia Santos",
+        "idade": 23,
+        "endereco": {
+          "cidade": "São Paulo",
+          "estado": "SP"
+        }
+      },
+      "financeiro": {
+        "convenio": "Plano de Saúde",
+        "custo_atendimento": 834.47
+      },
+      "nota_satisfacao": 3
+    },
+    {
+      "id_atendimento": 17,
+      "data_atendimento": "2026-03-20",
+      "tipo_atendimento": "Urgência",
+      "paciente": {
+        "id_paciente": 1017,
+        "nome": "Marcos Santos",
+        "idade": 21,
+        "endereco": {
+          "cidade": "Niterói",
+          "estado": "RJ"
+        }
+      },
+      "financeiro": {
+        "convenio": "Plano de Saúde",
+        "custo_atendimento": 3355.85
+      },
+      "nota_satisfacao": 5
+    },
+    {
+      "id_atendimento": 18,
+      "data_atendimento": "2026-09-08",
+      "tipo_atendimento": "Internação",
+      "paciente": {
+        "id_paciente": 1018,
+        "nome": "Ana Barbosa",
+        "idade": 47,
+        "endereco": {
+          "cidade": "Curitiba",
+          "estado": "PR"
+        }
+      },
+      "financeiro": {
+        "convenio": "SUS",
+        "custo_atendimento": 8267.95
+      },
+      "nota_satisfacao": 2
+    },
+    {
+      "id_atendimento": 19,
+      "data_atendimento": "2026-02-13",
+      "tipo_atendimento": "Internação",
+      "paciente": {
+        "id_paciente": 1019,
+        "nome": "Rafael Souza",
+        "idade": 9,
+        "endereco": {
+          "cidade": "Campinas",
+          "estado": "SP"
+        }
+      },
+      "financeiro": {
+        "convenio": "Plano de Saúde",
+        "custo_atendimento": 19848.36
+      },
+      "nota_satisfacao": 2
+    },
+    {
+      "id_atendimento": 20,
+      "data_atendimento": "2026-05-16",
+      "tipo_atendimento": "Urgência",
+      "paciente": {
+        "id_paciente": 1020,
+        "nome": "Sofia Souza",
+        "idade": 78,
+        "endereco": {
+          "cidade": "Rio de Janeiro",
+          "estado": "RJ"
+        }
+      },
+      "financeiro": {
+        "convenio": "SUS",
+        "custo_atendimento": 3389.53
+      },
+      "nota_satisfacao": 5
+    },
+    {
+      "id_atendimento": 21,
+      "data_atendimento": "2026-06-09",
+      "tipo_atendimento": "Urgência",
+      "paciente": {
+        "id_paciente": 1021,
+        "nome": "Natália Pereira",
+        "idade": 84,
+        "endereco": {
+          "cidade": "Niterói",
+          "estado": "RJ"
+        }
+      },
+      "financeiro": {
+        "convenio": "SUS",
+        "custo_atendimento": 1758.11
+      },
+      "nota_satisfacao": 5
+    },
+    {
+      "id_atendimento": 22,
+      "data_atendimento": "2026-04-26",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1022,
+        "nome": "Carla Gomes",
+        "idade": 3,
+        "endereco": {
+          "cidade": "Niterói",
+          "estado": "RJ"
+        }
+      },
+      "financeiro": {
+        "convenio": "Plano de Saúde",
+        "custo_atendimento": 565.44
+      },
+      "nota_satisfacao": 5
+    },
+    {
+      "id_atendimento": 23,
+      "data_atendimento": "2026-11-20",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1023,
+        "nome": "Bruno Dias",
+        "idade": 9,
+        "endereco": {
+          "cidade": "Campinas",
+          "estado": "SP"
+        }
+      },
+      "financeiro": {
+        "convenio": "Particular",
+        "custo_atendimento": 794.73
+      },
+      "nota_satisfacao": 1
+    },
+    {
+      "id_atendimento": 24,
+      "data_atendimento": "2026-09-06",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1024,
+        "nome": "Gabriela Nogueira",
+        "idade": 17,
+        "endereco": {
+          "cidade": "Belo Horizonte",
+          "estado": "MG"
+        }
+      },
+      "financeiro": {
+        "convenio": "Plano de Saúde",
+        "custo_atendimento": 851.64
+      },
+      "nota_satisfacao": 5
+    },
+    {
+      "id_atendimento": 25,
+      "data_atendimento": "2026-08-31",
+      "tipo_atendimento": "Urgência",
+      "paciente": {
+        "id_paciente": 1025,
+        "nome": "Otávio Dias",
+        "idade": 13,
+        "endereco": {
+          "cidade": "Niterói",
+          "estado": "RJ"
+        }
+      },
+      "financeiro": {
+        "convenio": "Particular",
+        "custo_atendimento": 2442.85
+      },
+      "nota_satisfacao": 3
+    },
+    {
+      "id_atendimento": 26,
+      "data_atendimento": "2026-01-28",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1026,
+        "nome": "Diego Almeida",
+        "idade": 52,
+        "endereco": {
+          "cidade": "Recife",
+          "estado": "PE"
+        }
+      },
+      "financeiro": {
+        "convenio": "Plano de Saúde",
+        "custo_atendimento": 404.48
+      },
+      "nota_satisfacao": 1
+    },
+    {
+      "id_atendimento": 27,
+      "data_atendimento": "2026-10-02",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1027,
+        "nome": "Patrícia Cardoso",
+        "idade": 55,
+        "endereco": {
+          "cidade": "Niterói",
+          "estado": "RJ"
+        }
+      },
+      "financeiro": {
+        "convenio": "Particular",
+        "custo_atendimento": 358.91
+      },
+      "nota_satisfacao": 2
+    },
+    {
+      "id_atendimento": 28,
+      "data_atendimento": "2026-08-15",
+      "tipo_atendimento": "Internação",
+      "paciente": {
+        "id_paciente": 1028,
+        "nome": "Thiago Barbosa",
+        "idade": 7,
+        "endereco": {
+          "cidade": "Campinas",
+          "estado": "SP"
+        }
+      },
+      "financeiro": {
+        "convenio": "Plano de Saúde",
+        "custo_atendimento": 24984.21
+      },
+      "nota_satisfacao": 1
+    },
+    {
+      "id_atendimento": 29,
+      "data_atendimento": "2026-03-27",
+      "tipo_atendimento": "Internação",
+      "paciente": {
+        "id_paciente": 1029,
+        "nome": "Otávio Martins",
+        "idade": 62,
+        "endereco": {
+          "cidade": "Niterói",
+          "estado": "RJ"
+        }
+      },
+      "financeiro": {
+        "convenio": "Particular",
+        "custo_atendimento": 22022.31
+      },
+      "nota_satisfacao": 1
+    },
+    {
+      "id_atendimento": 30,
+      "data_atendimento": "2026-07-19",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1030,
+        "nome": "Isabela Santos",
+        "idade": 59,
+        "endereco": {
+          "cidade": "São Paulo",
+          "estado": "SP"
+        }
+      },
+      "financeiro": {
+        "convenio": "SUS",
+        "custo_atendimento": 467.26
+      },
+      "nota_satisfacao": 5
+    },
+    {
+      "id_atendimento": 31,
+      "data_atendimento": "2026-03-21",
+      "tipo_atendimento": "Urgência",
+      "paciente": {
+        "id_paciente": 1031,
+        "nome": "Gabriela Ferreira",
+        "idade": 28,
+        "endereco": {
+          "cidade": "Recife",
+          "estado": "PE"
+        }
+      },
+      "financeiro": {
+        "convenio": "Particular",
+        "custo_atendimento": 2195.46
+      },
+      "nota_satisfacao": 5
+    },
+    {
+      "id_atendimento": 32,
+      "data_atendimento": "2026-01-30",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1032,
+        "nome": "Bruno Oliveira",
+        "idade": 62,
+        "endereco": {
+          "cidade": "Curitiba",
+          "estado": "PR"
+        }
+      },
+      "financeiro": {
+        "convenio": "Plano de Saúde",
+        "custo_atendimento": 839.54
+      },
+      "nota_satisfacao": 5
+    },
+    {
+      "id_atendimento": 33,
+      "data_atendimento": "2026-04-06",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1033,
+        "nome": "Carla Oliveira",
+        "idade": 9,
+        "endereco": {
+          "cidade": "Campinas",
+          "estado": "SP"
+        }
+      },
+      "financeiro": {
+        "convenio": "Plano de Saúde",
+        "custo_atendimento": 796.36
+      },
+      "nota_satisfacao": 4
+    },
+    {
+      "id_atendimento": 34,
+      "data_atendimento": "2026-10-24",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1034,
+        "nome": "Yuri Almeida",
+        "idade": 80,
+        "endereco": {
+          "cidade": "Niterói",
+          "estado": "RJ"
+        }
+      },
+      "financeiro": {
+        "convenio": "Particular",
+        "custo_atendimento": 464.42
+      },
+      "nota_satisfacao": 5
+    },
+    {
+      "id_atendimento": 35,
+      "data_atendimento": "2026-05-14",
+      "tipo_atendimento": "Urgência",
+      "paciente": {
+        "id_paciente": 1035,
+        "nome": "Gabriela Pereira",
+        "idade": 41,
+        "endereco": {
+          "cidade": "Curitiba",
+          "estado": "PR"
+        }
+      },
+      "financeiro": {
+        "convenio": "Particular",
+        "custo_atendimento": 1223.4
+      },
+      "nota_satisfacao": 2
+    },
+    {
+      "id_atendimento": 36,
+      "data_atendimento": "2026-08-23",
+      "tipo_atendimento": "Urgência",
+      "paciente": {
+        "id_paciente": 1036,
+        "nome": "Larissa Santos",
+        "idade": 10,
+        "endereco": {
+          "cidade": "Belo Horizonte",
+          "estado": "MG"
+        }
+      },
+      "financeiro": {
+        "convenio": "Particular",
+        "custo_atendimento": 1820.69
+      },
+      "nota_satisfacao": 5
+    },
+    {
+      "id_atendimento": 37,
+      "data_atendimento": "2026-10-03",
+      "tipo_atendimento": "Internação",
+      "paciente": {
+        "id_paciente": 1037,
+        "nome": "Gabriela Nogueira",
+        "idade": 34,
+        "endereco": {
+          "cidade": "Campinas",
+          "estado": "SP"
+        }
+      },
+      "financeiro": {
+        "convenio": "Particular",
+        "custo_atendimento": 23531.71
+      },
+      "nota_satisfacao": 1
+    },
+    {
+      "id_atendimento": 38,
+      "data_atendimento": "2026-05-26",
+      "tipo_atendimento": "Internação",
+      "paciente": {
+        "id_paciente": 1038,
+        "nome": "Felipe Martins",
+        "idade": 70,
+        "endereco": {
+          "cidade": "Curitiba",
+          "estado": "PR"
+        }
+      },
+      "financeiro": {
+        "convenio": "Plano de Saúde",
+        "custo_atendimento": 9655.38
+      },
+      "nota_satisfacao": 5
+    },
+    {
+      "id_atendimento": 39,
+      "data_atendimento": "2026-02-23",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1039,
+        "nome": "Elisa Ferreira",
+        "idade": 15,
+        "endereco": {
+          "cidade": "Belo Horizonte",
+          "estado": "MG"
+        }
+      },
+      "financeiro": {
+        "convenio": "Particular",
+        "custo_atendimento": 706.81
+      },
+      "nota_satisfacao": 2
+    },
+    {
+      "id_atendimento": 40,
+      "data_atendimento": "2026-06-25",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1040,
+        "nome": "Gabriela Pereira",
+        "idade": 82,
+        "endereco": {
+          "cidade": "Niterói",
+          "estado": "RJ"
+        }
+      },
+      "financeiro": {
+        "convenio": "SUS",
+        "custo_atendimento": 529.06
+      },
+      "nota_satisfacao": 3
+    },
+    {
+      "id_atendimento": 41,
+      "data_atendimento": "2026-02-17",
+      "tipo_atendimento": "Internação",
+      "paciente": {
+        "id_paciente": 1041,
+        "nome": "Otávio Souza",
+        "idade": 36,
+        "endereco": {
+          "cidade": "São Paulo",
+          "estado": "SP"
+        }
+      },
+      "financeiro": {
+        "convenio": "Particular",
+        "custo_atendimento": 3078.01
+      },
+      "nota_satisfacao": 2
+    },
+    {
+      "id_atendimento": 42,
+      "data_atendimento": "2026-03-24",
+      "tipo_atendimento": "Urgência",
+      "paciente": {
+        "id_paciente": 1042,
+        "nome": "Patrícia Nogueira",
+        "idade": 55,
+        "endereco": {
+          "cidade": "Belo Horizonte",
+          "estado": "MG"
+        }
+      },
+      "financeiro": {
+        "convenio": "Plano de Saúde",
+        "custo_atendimento": 429.98
+      },
+      "nota_satisfacao": 1
+    },
+    {
+      "id_atendimento": 43,
+      "data_atendimento": "2026-10-07",
+      "tipo_atendimento": "Internação",
+      "paciente": {
+        "id_paciente": 1043,
+        "nome": "Bruno Souza",
+        "idade": 48,
+        "endereco": {
+          "cidade": "Rio de Janeiro",
+          "estado": "RJ"
+        }
+      },
+      "financeiro": {
+        "convenio": "Plano de Saúde",
+        "custo_atendimento": 15155.55
+      },
+      "nota_satisfacao": 4
+    },
+    {
+      "id_atendimento": 44,
+      "data_atendimento": "2026-07-06",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1044,
+        "nome": "Bruno Gomes",
+        "idade": 27,
+        "endereco": {
+          "cidade": "Belo Horizonte",
+          "estado": "MG"
+        }
+      },
+      "financeiro": {
+        "convenio": "Plano de Saúde",
+        "custo_atendimento": 337.15
+      },
+      "nota_satisfacao": 1
+    },
+    {
+      "id_atendimento": 45,
+      "data_atendimento": "2026-11-14",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1045,
+        "nome": "Elisa Dias",
+        "idade": 21,
+        "endereco": {
+          "cidade": "Porto Alegre",
+          "estado": "RS"
+        }
+      },
+      "financeiro": {
+        "convenio": "Particular",
+        "custo_atendimento": 811.06
+      },
+      "nota_satisfacao": 1
+    },
+    {
+      "id_atendimento": 46,
+      "data_atendimento": "2026-07-30",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1046,
+        "nome": "Heitor Ferreira",
+        "idade": 21,
+        "endereco": {
+          "cidade": "Curitiba",
+          "estado": "PR"
+        }
+      },
+      "financeiro": {
+        "convenio": "Plano de Saúde",
+        "custo_atendimento": 231.07
+      },
+      "nota_satisfacao": 1
+    },
+    {
+      "id_atendimento": 47,
+      "data_atendimento": "2026-04-13",
+      "tipo_atendimento": "Internação",
+      "paciente": {
+        "id_paciente": 1047,
+        "nome": "Patrícia Gomes",
+        "idade": 40,
+        "endereco": {
+          "cidade": "Niterói",
+          "estado": "RJ"
+        }
+      },
+      "financeiro": {
+        "convenio": "Particular",
+        "custo_atendimento": 7904.32
+      },
+      "nota_satisfacao": 2
+    },
+    {
+      "id_atendimento": 48,
+      "data_atendimento": "2026-02-05",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1048,
+        "nome": "Isabela Gomes",
+        "idade": 83,
+        "endereco": {
+          "cidade": "Belo Horizonte",
+          "estado": "MG"
+        }
+      },
+      "financeiro": {
+        "convenio": "Plano de Saúde",
+        "custo_atendimento": 449.76
+      },
+      "nota_satisfacao": 5
+    },
+    {
+      "id_atendimento": 49,
+      "data_atendimento": "2026-03-01",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1049,
+        "nome": "Isabela Cardoso",
+        "idade": 75,
+        "endereco": {
+          "cidade": "São Paulo",
+          "estado": "SP"
+        }
+      },
+      "financeiro": {
+        "convenio": "SUS",
+        "custo_atendimento": 178.69
+      },
+      "nota_satisfacao": 5
+    },
+    {
+      "id_atendimento": 50,
+      "data_atendimento": "2026-08-12",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1050,
+        "nome": "Yuri Nogueira",
+        "idade": 15,
+        "endereco": {
+          "cidade": "Curitiba",
+          "estado": "PR"
+        }
+      },
+      "financeiro": {
+        "convenio": "SUS",
+        "custo_atendimento": 824.63
+      },
+      "nota_satisfacao": 2
+    },
+    {
+      "id_atendimento": 51,
+      "data_atendimento": "2026-01-01",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1051,
+        "nome": "Sofia Santos",
+        "idade": 69,
+        "endereco": {
+          "cidade": "Porto Alegre",
+          "estado": "RS"
+        }
+      },
+      "financeiro": {
+        "convenio": "Plano de Saúde",
+        "custo_atendimento": 689.57
+      },
+      "nota_satisfacao": 2
+    },
+    {
+      "id_atendimento": 52,
+      "data_atendimento": "2026-06-19",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1052,
+        "nome": "Yuri Gomes",
+        "idade": 85,
+        "endereco": {
+          "cidade": "Campinas",
+          "estado": "SP"
+        }
+      },
+      "financeiro": {
+        "convenio": "Particular",
+        "custo_atendimento": 689.82
+      },
+      "nota_satisfacao": 3
+    },
+    {
+      "id_atendimento": 53,
+      "data_atendimento": "2026-06-17",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1053,
+        "nome": "Natália Ribeiro",
+        "idade": 38,
+        "endereco": {
+          "cidade": "Porto Alegre",
+          "estado": "RS"
+        }
+      },
+      "financeiro": {
+        "convenio": "Plano de Saúde",
+        "custo_atendimento": 245.47
+      },
+      "nota_satisfacao": 4
+    },
+    {
+      "id_atendimento": 54,
+      "data_atendimento": "2026-03-31",
+      "tipo_atendimento": "Urgência",
+      "paciente": {
+        "id_paciente": 1054,
+        "nome": "Yuri Oliveira",
+        "idade": 39,
+        "endereco": {
+          "cidade": "Porto Alegre",
+          "estado": "RS"
+        }
+      },
+      "financeiro": {
+        "convenio": "SUS",
+        "custo_atendimento": 2098.61
+      },
+      "nota_satisfacao": 1
+    },
+    {
+      "id_atendimento": 55,
+      "data_atendimento": "2026-08-09",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1055,
+        "nome": "Vanessa Oliveira",
+        "idade": 84,
+        "endereco": {
+          "cidade": "Niterói",
+          "estado": "RJ"
+        }
+      },
+      "financeiro": {
+        "convenio": "SUS",
+        "custo_atendimento": 498.74
+      },
+      "nota_satisfacao": 4
+    },
+    {
+      "id_atendimento": 56,
+      "data_atendimento": "2026-03-28",
+      "tipo_atendimento": "Urgência",
+      "paciente": {
+        "id_paciente": 1056,
+        "nome": "Carla Ferreira",
+        "idade": 66,
+        "endereco": {
+          "cidade": "Recife",
+          "estado": "PE"
+        }
+      },
+      "financeiro": {
+        "convenio": "Plano de Saúde",
+        "custo_atendimento": 2362.12
+      },
+      "nota_satisfacao": 3
+    },
+    {
+      "id_atendimento": 57,
+      "data_atendimento": "2026-06-08",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1057,
+        "nome": "Heitor Santos",
+        "idade": 26,
+        "endereco": {
+          "cidade": "Niterói",
+          "estado": "RJ"
+        }
+      },
+      "financeiro": {
+        "convenio": "Particular",
+        "custo_atendimento": 168.32
+      },
+      "nota_satisfacao": 2
+    },
+    {
+      "id_atendimento": 58,
+      "data_atendimento": "2026-08-22",
+      "tipo_atendimento": "Internação",
+      "paciente": {
+        "id_paciente": 1058,
+        "nome": "Otávio Pereira",
+        "idade": 74,
+        "endereco": {
+          "cidade": "Campinas",
+          "estado": "SP"
+        }
+      },
+      "financeiro": {
+        "convenio": "Particular",
+        "custo_atendimento": 18803.61
+      },
+      "nota_satisfacao": 4
+    },
+    {
+      "id_atendimento": 59,
+      "data_atendimento": "2026-03-17",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1059,
+        "nome": "Ana Santos",
+        "idade": 14,
+        "endereco": {
+          "cidade": "Niterói",
+          "estado": "RJ"
+        }
+      },
+      "financeiro": {
+        "convenio": "SUS",
+        "custo_atendimento": 314.13
+      },
+      "nota_satisfacao": 5
+    },
+    {
+      "id_atendimento": 60,
+      "data_atendimento": "2026-03-04",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1060,
+        "nome": "Patrícia Cardoso",
+        "idade": 60,
+        "endereco": {
+          "cidade": "Niterói",
+          "estado": "RJ"
+        }
+      },
+      "financeiro": {
+        "convenio": "Plano de Saúde",
+        "custo_atendimento": 548.35
+      },
+      "nota_satisfacao": 5
+    },
+    {
+      "id_atendimento": 61,
+      "data_atendimento": "2026-11-10",
+      "tipo_atendimento": "Urgência",
+      "paciente": {
+        "id_paciente": 1061,
+        "nome": "Sofia Lima",
+        "idade": 71,
+        "endereco": {
+          "cidade": "Recife",
+          "estado": "PE"
+        }
+      },
+      "financeiro": {
+        "convenio": "SUS",
+        "custo_atendimento": 3181.35
+      },
+      "nota_satisfacao": 4
+    },
+    {
+      "id_atendimento": 62,
+      "data_atendimento": "2026-11-23",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1062,
+        "nome": "Isabela Santos",
+        "idade": 67,
+        "endereco": {
+          "cidade": "Niterói",
+          "estado": "RJ"
+        }
+      },
+      "financeiro": {
+        "convenio": "SUS",
+        "custo_atendimento": 620.06
+      },
+      "nota_satisfacao": 3
+    },
+    {
+      "id_atendimento": 63,
+      "data_atendimento": "2026-05-01",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1063,
+        "nome": "Isabela Gomes",
+        "idade": 41,
+        "endereco": {
+          "cidade": "Belo Horizonte",
+          "estado": "MG"
+        }
+      },
+      "financeiro": {
+        "convenio": "Plano de Saúde",
+        "custo_atendimento": 210.43
+      },
+      "nota_satisfacao": 2
+    },
+    {
+      "id_atendimento": 64,
+      "data_atendimento": "2026-04-20",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1064,
+        "nome": "Carla Lima",
+        "idade": 53,
+        "endereco": {
+          "cidade": "Rio de Janeiro",
+          "estado": "RJ"
+        }
+      },
+      "financeiro": {
+        "convenio": "SUS",
+        "custo_atendimento": 556.96
+      },
+      "nota_satisfacao": 4
+    },
+    {
+      "id_atendimento": 65,
+      "data_atendimento": "2026-07-19",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1065,
+        "nome": "Vanessa Ribeiro",
+        "idade": 3,
+        "endereco": {
+          "cidade": "Porto Alegre",
+          "estado": "RS"
+        }
+      },
+      "financeiro": {
+        "convenio": "Plano de Saúde",
+        "custo_atendimento": 435.29
+      },
+      "nota_satisfacao": 1
+    },
+    {
+      "id_atendimento": 66,
+      "data_atendimento": "2026-07-19",
+      "tipo_atendimento": "Internação",
+      "paciente": {
+        "id_paciente": 1066,
+        "nome": "Otávio Nogueira",
+        "idade": 70,
+        "endereco": {
+          "cidade": "Belo Horizonte",
+          "estado": "MG"
+        }
+      },
+      "financeiro": {
+        "convenio": "Plano de Saúde",
+        "custo_atendimento": 22751.85
+      },
+      "nota_satisfacao": 4
+    },
+    {
+      "id_atendimento": 67,
+      "data_atendimento": "2026-09-06",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1067,
+        "nome": "Ana Lima",
+        "idade": 44,
+        "endereco": {
+          "cidade": "Porto Alegre",
+          "estado": "RS"
+        }
+      },
+      "financeiro": {
+        "convenio": "Plano de Saúde",
+        "custo_atendimento": 659.36
+      },
+      "nota_satisfacao": 4
+    },
+    {
+      "id_atendimento": 68,
+      "data_atendimento": "2026-03-07",
+      "tipo_atendimento": "Urgência",
+      "paciente": {
+        "id_paciente": 1068,
+        "nome": "Yuri Nogueira",
+        "idade": 4,
+        "endereco": {
+          "cidade": "Recife",
+          "estado": "PE"
+        }
+      },
+      "financeiro": {
+        "convenio": "SUS",
+        "custo_atendimento": 2234.87
+      },
+      "nota_satisfacao": 1
+    },
+    {
+      "id_atendimento": 69,
+      "data_atendimento": "2026-03-11",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1069,
+        "nome": "Patrícia Cardoso",
+        "idade": 7,
+        "endereco": {
+          "cidade": "Porto Alegre",
+          "estado": "RS"
+        }
+      },
+      "financeiro": {
+        "convenio": "SUS",
+        "custo_atendimento": 434.33
+      },
+      "nota_satisfacao": 2
+    },
+    {
+      "id_atendimento": 70,
+      "data_atendimento": "2026-07-14",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1070,
+        "nome": "Isabela Santos",
+        "idade": 54,
+        "endereco": {
+          "cidade": "Curitiba",
+          "estado": "PR"
+        }
+      },
+      "financeiro": {
+        "convenio": "SUS",
+        "custo_atendimento": 776.18
+      },
+      "nota_satisfacao": 4
+    },
+    {
+      "id_atendimento": 71,
+      "data_atendimento": "2026-06-29",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1071,
+        "nome": "Heitor Pereira",
+        "idade": 9,
+        "endereco": {
+          "cidade": "São Paulo",
+          "estado": "SP"
+        }
+      },
+      "financeiro": {
+        "convenio": "Plano de Saúde",
+        "custo_atendimento": 180.19
+      },
+      "nota_satisfacao": 1
+    },
+    {
+      "id_atendimento": 72,
+      "data_atendimento": "2026-01-11",
+      "tipo_atendimento": "Internação",
+      "paciente": {
+        "id_paciente": 1072,
+        "nome": "Yuri Cardoso",
+        "idade": 31,
+        "endereco": {
+          "cidade": "Niterói",
+          "estado": "RJ"
+        }
+      },
+      "financeiro": {
+        "convenio": "Particular",
+        "custo_atendimento": 13418.34
+      },
+      "nota_satisfacao": 1
+    },
+    {
+      "id_atendimento": 73,
+      "data_atendimento": "2026-08-27",
+      "tipo_atendimento": "Urgência",
+      "paciente": {
+        "id_paciente": 1073,
+        "nome": "Isabela Santos",
+        "idade": 48,
+        "endereco": {
+          "cidade": "Niterói",
+          "estado": "RJ"
+        }
+      },
+      "financeiro": {
+        "convenio": "Particular",
+        "custo_atendimento": 2278.27
+      },
+      "nota_satisfacao": 1
+    },
+    {
+      "id_atendimento": 74,
+      "data_atendimento": "2026-06-09",
+      "tipo_atendimento": "Urgência",
+      "paciente": {
+        "id_paciente": 1074,
+        "nome": "Diego Oliveira",
+        "idade": 4,
+        "endereco": {
+          "cidade": "Rio de Janeiro",
+          "estado": "RJ"
+        }
+      },
+      "financeiro": {
+        "convenio": "SUS",
+        "custo_atendimento": 2184.97
+      },
+      "nota_satisfacao": 4
+    },
+    {
+      "id_atendimento": 75,
+      "data_atendimento": "2026-02-08",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1075,
+        "nome": "Vanessa Ribeiro",
+        "idade": 81,
+        "endereco": {
+          "cidade": "Niterói",
+          "estado": "RJ"
+        }
+      },
+      "financeiro": {
+        "convenio": "Particular",
+        "custo_atendimento": 226.43
+      },
+      "nota_satisfacao": 3
+    },
+    {
+      "id_atendimento": 76,
+      "data_atendimento": "2026-10-17",
+      "tipo_atendimento": "Internação",
+      "paciente": {
+        "id_paciente": 1076,
+        "nome": "Bruno Gomes",
+        "idade": 69,
+        "endereco": {
+          "cidade": "Campinas",
+          "estado": "SP"
+        }
+      },
+      "financeiro": {
+        "convenio": "SUS",
+        "custo_atendimento": 17553.47
+      },
+      "nota_satisfacao": 1
+    },
+    {
+      "id_atendimento": 77,
+      "data_atendimento": "2026-01-07",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1077,
+        "nome": "Otávio Souza",
+        "idade": 63,
+        "endereco": {
+          "cidade": "Curitiba",
+          "estado": "PR"
+        }
+      },
+      "financeiro": {
+        "convenio": "Particular",
+        "custo_atendimento": 475.14
+      },
+      "nota_satisfacao": 3
+    },
+    {
+      "id_atendimento": 78,
+      "data_atendimento": "2026-03-20",
+      "tipo_atendimento": "Urgência",
+      "paciente": {
+        "id_paciente": 1078,
+        "nome": "Otávio Cardoso",
+        "idade": 67,
+        "endereco": {
+          "cidade": "Recife",
+          "estado": "PE"
+        }
+      },
+      "financeiro": {
+        "convenio": "Plano de Saúde",
+        "custo_atendimento": 1237.26
+      },
+      "nota_satisfacao": 5
+    },
+    {
+      "id_atendimento": 79,
+      "data_atendimento": "2026-08-12",
+      "tipo_atendimento": "Urgência",
+      "paciente": {
+        "id_paciente": 1079,
+        "nome": "Vanessa Ferreira",
+        "idade": 42,
+        "endereco": {
+          "cidade": "Recife",
+          "estado": "PE"
+        }
+      },
+      "financeiro": {
+        "convenio": "Particular",
+        "custo_atendimento": 2975.27
+      },
+      "nota_satisfacao": 1
+    },
+    {
+      "id_atendimento": 80,
+      "data_atendimento": "2026-05-05",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1080,
+        "nome": "Patrícia Oliveira",
+        "idade": 79,
+        "endereco": {
+          "cidade": "Recife",
+          "estado": "PE"
+        }
+      },
+      "financeiro": {
+        "convenio": "Plano de Saúde",
+        "custo_atendimento": 434.24
+      },
+      "nota_satisfacao": 1
+    },
+    {
+      "id_atendimento": 81,
+      "data_atendimento": "2026-04-04",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1081,
+        "nome": "Rafael Dias",
+        "idade": 46,
+        "endereco": {
+          "cidade": "Curitiba",
+          "estado": "PR"
+        }
+      },
+      "financeiro": {
+        "convenio": "SUS",
+        "custo_atendimento": 405.25
+      },
+      "nota_satisfacao": 5
+    },
+    {
+      "id_atendimento": 82,
+      "data_atendimento": "2026-10-12",
+      "tipo_atendimento": "Urgência",
+      "paciente": {
+        "id_paciente": 1082,
+        "nome": "Ana Nogueira",
+        "idade": 25,
+        "endereco": {
+          "cidade": "Belo Horizonte",
+          "estado": "MG"
+        }
+      },
+      "financeiro": {
+        "convenio": "Particular",
+        "custo_atendimento": 1148.2
+      },
+      "nota_satisfacao": 4
+    },
+    {
+      "id_atendimento": 83,
+      "data_atendimento": "2026-09-01",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1083,
+        "nome": "Rafael Martins",
+        "idade": 3,
+        "endereco": {
+          "cidade": "Niterói",
+          "estado": "RJ"
+        }
+      },
+      "financeiro": {
+        "convenio": "Particular",
+        "custo_atendimento": 370.68
+      },
+      "nota_satisfacao": 4
+    },
+    {
+      "id_atendimento": 84,
+      "data_atendimento": "2026-10-25",
+      "tipo_atendimento": "Urgência",
+      "paciente": {
+        "id_paciente": 1084,
+        "nome": "Marcos Martins",
+        "idade": 71,
+        "endereco": {
+          "cidade": "Belo Horizonte",
+          "estado": "MG"
+        }
+      },
+      "financeiro": {
+        "convenio": "Plano de Saúde",
+        "custo_atendimento": 1465.65
+      },
+      "nota_satisfacao": 5
+    },
+    {
+      "id_atendimento": 85,
+      "data_atendimento": "2026-05-19",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1085,
+        "nome": "João Ferreira",
+        "idade": 30,
+        "endereco": {
+          "cidade": "Recife",
+          "estado": "PE"
+        }
+      },
+      "financeiro": {
+        "convenio": "Particular",
+        "custo_atendimento": 690.96
+      },
+      "nota_satisfacao": 3
+    },
+    {
+      "id_atendimento": 86,
+      "data_atendimento": "2026-04-09",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1086,
+        "nome": "Gabriela Ribeiro",
+        "idade": 62,
+        "endereco": {
+          "cidade": "Rio de Janeiro",
+          "estado": "RJ"
+        }
+      },
+      "financeiro": {
+        "convenio": "SUS",
+        "custo_atendimento": 693.44
+      },
+      "nota_satisfacao": 5
+    },
+    {
+      "id_atendimento": 87,
+      "data_atendimento": "2026-04-10",
+      "tipo_atendimento": "Urgência",
+      "paciente": {
+        "id_paciente": 1087,
+        "nome": "João Dias",
+        "idade": 47,
+        "endereco": {
+          "cidade": "Campinas",
+          "estado": "SP"
+        }
+      },
+      "financeiro": {
+        "convenio": "Particular",
+        "custo_atendimento": 1337.03
+      },
+      "nota_satisfacao": 5
+    },
+    {
+      "id_atendimento": 88,
+      "data_atendimento": "2026-01-28",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1088,
+        "nome": "Thiago Ferreira",
+        "idade": 90,
+        "endereco": {
+          "cidade": "São Paulo",
+          "estado": "SP"
+        }
+      },
+      "financeiro": {
+        "convenio": "Particular",
+        "custo_atendimento": 628.4
+      },
+      "nota_satisfacao": 4
+    },
+    {
+      "id_atendimento": 89,
+      "data_atendimento": "2026-10-21",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1089,
+        "nome": "João Martins",
+        "idade": 62,
+        "endereco": {
+          "cidade": "São Paulo",
+          "estado": "SP"
+        }
+      },
+      "financeiro": {
+        "convenio": "SUS",
+        "custo_atendimento": 405.53
+      },
+      "nota_satisfacao": 1
+    },
+    {
+      "id_atendimento": 90,
+      "data_atendimento": "2026-02-28",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1090,
+        "nome": "Carla Lima",
+        "idade": 63,
+        "endereco": {
+          "cidade": "Recife",
+          "estado": "PE"
+        }
+      },
+      "financeiro": {
+        "convenio": "Particular",
+        "custo_atendimento": 582.77
+      },
+      "nota_satisfacao": 1
+    },
+    {
+      "id_atendimento": 91,
+      "data_atendimento": "2026-02-13",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1091,
+        "nome": "Heitor Barbosa",
+        "idade": 72,
+        "endereco": {
+          "cidade": "Belo Horizonte",
+          "estado": "MG"
+        }
+      },
+      "financeiro": {
+        "convenio": "SUS",
+        "custo_atendimento": 604.74
+      },
+      "nota_satisfacao": 5
+    },
+    {
+      "id_atendimento": 92,
+      "data_atendimento": "2026-08-19",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1092,
+        "nome": "Patrícia Ferreira",
+        "idade": 76,
+        "endereco": {
+          "cidade": "Porto Alegre",
+          "estado": "RS"
+        }
+      },
+      "financeiro": {
+        "convenio": "SUS",
+        "custo_atendimento": 379.04
+      },
+      "nota_satisfacao": 5
+    },
+    {
+      "id_atendimento": 93,
+      "data_atendimento": "2026-04-17",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1093,
+        "nome": "Gabriela Ferreira",
+        "idade": 85,
+        "endereco": {
+          "cidade": "Campinas",
+          "estado": "SP"
+        }
+      },
+      "financeiro": {
+        "convenio": "Particular",
+        "custo_atendimento": 267.79
+      },
+      "nota_satisfacao": 2
+    },
+    {
+      "id_atendimento": 94,
+      "data_atendimento": "2026-01-02",
+      "tipo_atendimento": "Urgência",
+      "paciente": {
+        "id_paciente": 1094,
+        "nome": "Otávio Martins",
+        "idade": 89,
+        "endereco": {
+          "cidade": "Rio de Janeiro",
+          "estado": "RJ"
+        }
+      },
+      "financeiro": {
+        "convenio": "Plano de Saúde",
+        "custo_atendimento": 1856.73
+      },
+      "nota_satisfacao": 1
+    },
+    {
+      "id_atendimento": 95,
+      "data_atendimento": "2026-08-21",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1095,
+        "nome": "Carla Pereira",
+        "idade": 30,
+        "endereco": {
+          "cidade": "Belo Horizonte",
+          "estado": "MG"
+        }
+      },
+      "financeiro": {
+        "convenio": "SUS",
+        "custo_atendimento": 740.87
+      },
+      "nota_satisfacao": 5
+    },
+    {
+      "id_atendimento": 96,
+      "data_atendimento": "2026-08-06",
+      "tipo_atendimento": "Urgência",
+      "paciente": {
+        "id_paciente": 1096,
+        "nome": "Diego Nogueira",
+        "idade": 29,
+        "endereco": {
+          "cidade": "Niterói",
+          "estado": "RJ"
+        }
+      },
+      "financeiro": {
+        "convenio": "Plano de Saúde",
+        "custo_atendimento": 861.87
+      },
+      "nota_satisfacao": 3
+    },
+    {
+      "id_atendimento": 97,
+      "data_atendimento": "2026-01-31",
+      "tipo_atendimento": "Urgência",
+      "paciente": {
+        "id_paciente": 1097,
+        "nome": "Felipe Santos",
+        "idade": 40,
+        "endereco": {
+          "cidade": "Campinas",
+          "estado": "SP"
+        }
+      },
+      "financeiro": {
+        "convenio": "Plano de Saúde",
+        "custo_atendimento": 2721.77
+      },
+      "nota_satisfacao": 5
+    },
+    {
+      "id_atendimento": 98,
+      "data_atendimento": "2026-03-05",
+      "tipo_atendimento": "Internação",
+      "paciente": {
+        "id_paciente": 1098,
+        "nome": "Patrícia Ribeiro",
+        "idade": 39,
+        "endereco": {
+          "cidade": "Recife",
+          "estado": "PE"
+        }
+      },
+      "financeiro": {
+        "convenio": "Plano de Saúde",
+        "custo_atendimento": 11855.19
+      },
+      "nota_satisfacao": 3
+    },
+    {
+      "id_atendimento": 99,
+      "data_atendimento": "2026-08-13",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1099,
+        "nome": "Carla Oliveira",
+        "idade": 6,
+        "endereco": {
+          "cidade": "Recife",
+          "estado": "PE"
+        }
+      },
+      "financeiro": {
+        "convenio": "SUS",
+        "custo_atendimento": 700.9
+      },
+      "nota_satisfacao": 5
+    },
+    {
+      "id_atendimento": 100,
+      "data_atendimento": "2026-04-28",
+      "tipo_atendimento": "Consulta",
+      "paciente": {
+        "id_paciente": 1100,
+        "nome": "Vanessa Oliveira",
+        "idade": 3,
+        "endereco": {
+          "cidade": "Campinas",
+          "estado": "SP"
+        }
+      },
+      "financeiro": {
+        "convenio": "Plano de Saúde",
+        "custo_atendimento": 766.07
+      },
+      "nota_satisfacao": 5
+    }
+  ]
+}
